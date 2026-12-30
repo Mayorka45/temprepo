@@ -1,0 +1,22 @@
+{
+  "name": "recu-munisys-beespace",
+  "private": true,
+  "description": "BeeSpace integration for reçu: receipt images in, BeeSpace expense-sheet rows out. Separate from the capstone.",
+  "type": "module",
+  "scripts": {
+    "demo": "node run.mjs",
+    "images": "node build-images.mjs",
+    "postman": "node postman/make-postman.mjs",
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "key": "node keys.mjs",
+    "test": "node --test test/integration.test.js",
+    "test:e2e": "node --test --test-concurrency=1 test/e2e.test.js"
+  },
+  "dependencies": {
+    "busboy": "1.6.0",
+    "dotenv": "16.4.7",
+    "express": "5.1.0",
+    "pg": "8.13.1"
+  }
+}

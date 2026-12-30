@@ -1,0 +1,8 @@
+**
+!capture_ocr.py
+!ocr_engine.py
+!receipt_geometry.py
+!receipt_vocab.py
+!receipt_classifier.py
+!munisys/ocr_service.py
+!models/rapidocr/**

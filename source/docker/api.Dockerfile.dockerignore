@@ -1,0 +1,6 @@
+**
+!munisys/package.json
+!munisys/package-lock.json
+!munisys/src/**
+!munisys/keys.mjs
+!backend/src/export/beespace.js
