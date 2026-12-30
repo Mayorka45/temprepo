@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadType</key>
+      <string>com.apple.webClip.managed</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>PayloadIdentifier</key>
+      <string>ma.munisys.recu.webclip</string>
+      <key>PayloadUUID</key>
+      <string>6B1F8E2A-3C4D-4E5F-9A0B-1C2D3E4F5A6B</string>
+      <key>PayloadDisplayName</key>
+      <string>reçu</string>
+      <key>Label</key>
+      <string>reçu</string>
+      <key>URL</key>
+      <string>https://recu.example.com/</string>
+      <key>FullScreen</key>
+      <true/>
+      <key>IsRemovable</key>
+      <true/>
+      <key>Precomposed</key>
+      <true/>
+    </dict>
+  </array>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+  <key>PayloadIdentifier</key>
+  <string>ma.munisys.recu</string>
+  <key>PayloadUUID</key>
+  <string>0D5C7A91-8B2E-4F36-A1C4-7E9B2D3F6A80</string>
+  <key>PayloadDisplayName</key>
+  <string>reçu: expense receipts</string>
+  <key>PayloadDescription</key>
+  <string>Adds the reçu app to the home screen.</string>
+  <key>PayloadOrganization</key>
+  <string>Munisys</string>
+  <key>PayloadRemovalDisallowed</key>
+  <false/>
+</dict>
+</plist>
